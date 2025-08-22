@@ -1,0 +1,122 @@
+[
+  {
+    "questionNo": 1,
+    "question": "Henry Ford made cars more accessible by producing them using a(n) ________.",
+    "options": ["assembly line", "Quadricycle", "horseless carriage", "Model T"],
+    "correct": 0
+  },
+  {
+    "questionNo": 2,
+    "question": "Henry Ford was born in ________ in 1863.",
+    "options": ["Detroit", "Michigan", "Edison Illuminating Company", "Ford Motor Company"],
+    "correct": 1
+  },
+  {
+    "questionNo": 3,
+    "question": "Henry Ford started the ________ after leaving his first company.",
+    "options": ["Edison Illuminating Company", "Quadricycle Company", "Ford Motor Company", "Assembly Line Company"],
+    "correct": 2
+  },
+  {
+    "questionNo": 4,
+    "question": "Henry Ford married ________ in 1888.",
+    "options": ["Clara Bryant", "Thomas Edison", "Quadricycle", "Model T"],
+    "correct": 0
+  },
+  {
+    "questionNo": 5,
+    "question": "After getting married, Henry Ford worked in a ________.",
+    "options": ["sawmill", "factory", "farm", "watch repair shop"],
+    "correct": 0
+  },
+  {
+    "questionNo": 6,
+    "question": "How many siblings did Henry Ford have?",
+    "options": ["1", "2", "3", "4"],
+    "correct": 3
+  },
+  {
+    "questionNo": 7,
+    "question": "The word \"wages\" in the passage refers to:",
+    "options": ["the cost of materials", "the price of cars", "the money paid to workers", "the profits earned by the company"],
+    "correct": 2
+  },
+  {
+    "questionNo": 8,
+    "question": "In the sentence \"He worked on watches a lot and ended up helping many people fix their watches,\" what part of speech is \"their\"?",
+    "options": ["Noun", "Verb", "Adjective", "Possessive pronoun"],
+    "correct": 3
+  },
+  {
+    "questionNo": 9,
+    "question": "In the phrase “gasoline-powered horseless carriage” which word is an adjective?",
+    "options": ["Gasoline", "Powered", "Horseless", "Carriage"],
+    "correct": 2
+  },
+  {
+    "questionNo": 10,
+    "question": "Which word in the following sentence is an adjective: \"His 'Model T' car, released in 1908, was easy to drive and repair\"?",
+    "options": ["Model", "Released", "Easy", "Repair"],
+    "correct": 2
+  },
+  {
+    "questionNo": 11,
+    "question": "What was the name of Henry Ford's gasoline-powered horseless carriage?",
+    "options": ["Model T", "Assembly Line", "Quadricycle", "Clara Bryant"],
+    "correct": 2
+  },
+  {
+    "questionNo": 12,
+    "question": "The word \"varied\" is closest in meaning to:",
+    "options": ["different", "similar", "expensive", "cheap"],
+    "correct": 0
+  },
+  {
+    "questionNo": 13,
+    "question": "The word \"accessible\" in the passage means:",
+    "options": ["easy to understand", "easy to obtain or use", "easy to repair", "easy to drive"],
+    "correct": 1
+  },
+  {
+    "questionNo": 14,
+    "question": "What did Thomas Edison encourage Henry Ford to keep working on?",
+    "options": ["The assembly line", "The Quadricycle", "The horseless carriage", "The Model T"],
+    "correct": 2
+  },
+  {
+    "questionNo": 15,
+    "question": "Which of the following is a noun in the sentence \"Ford worked for the Edison Illuminating Company\"?",
+    "options": ["Worked", "Edison", "Illuminating", "For"],
+    "correct": 1
+  },
+  {
+    "questionNo": 16,
+    "question": "What made many people want to buy the Model T?",
+    "options": ["It was expensive", "It was difficult to repair", "It was easy to drive and repair", "It came in many colours"],
+    "correct": 2
+  },
+  {
+    "questionNo": 17,
+    "question": "In the sentence \"He needed to make a lot of cars very quickly,\" which word is an adverb?",
+    "options": ["Needed", "Make", "Lot", "Quickly"],
+    "correct": 3
+  },
+  {
+    "questionNo": 18,
+    "question": "Which of the following did Henry Ford not do when he was young?",
+    "options": ["Work on the family farm", "Take things apart to see how they work", "Help people fix their watches", "Design the Model T car"],
+    "correct": 3
+  },
+  {
+    "questionNo": 19,
+    "question": "Which title best captures the essence of this story?",
+    "options": ["The History of the Model T", "Henry Ford: Revolutionising the Automobile Industry"],
+    "correct": 1
+  },
+  {
+    "questionNo": 20,
+    "question": "In addition to using the assembly line, what was Henry Ford known for?",
+    "options": ["Paying his workers low wages", "Paying his workers fair wages", "Offering a wide variety of car colours", "Producing cars slowly"],
+    "correct": 1
+  }
+]
